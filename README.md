@@ -4,4 +4,4 @@
 
 ## OUTPUT
 
-![image](https://github.com/VijayVarshan2008/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/5ddd3d1bbad3f1878bbb2fa05f12281e8e2d5ac9/ex%3B2.1.jpg)
+![image](https://github.com/VijayVarshan2008/MP-1/blob/66319235b64330ab79380a784c3580dab6a2c3ad/MP-1%20drawing.png)
