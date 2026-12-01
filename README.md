@@ -1,6 +1,6 @@
 # MP-1
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+![image](https://github.com/VijayVarshan2008/MP-1/blob/8ad8c0140be3f6984805e11c88d8f62b6c15dd41/Screenshot%202026-12-01%20230848.png)
 
 ## OUTPUT
 
